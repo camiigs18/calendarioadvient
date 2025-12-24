@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calendario de Adviento Romántico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- PANTALLA INICIAL -->
+  <main id="home" class="home-screen" aria-label="Pantalla inicial">
+    <div class="hint">Presiona la casita</div>
+    <img id="house" class="house-img" src="https://i.imgur.com/XU80CUg.jpeg" alt="Casita">
+  </main>
+
+  <!-- CALENDARIO -->
+  <section id="calendar" class="calendar hidden" aria-hidden="true">
+    <div class="calendar-inner">
+      <h1 class="title">Calendario de Adviento</h1>
+      <div id="grid" class="grid"></div>
+    </div>
+  </section>
+
+  <!-- MODAL CÓDIGO -->
+  <div id="codeModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <p class="modal-msg">Aún no es el día, todavía no puedes entrar.</p>
+      <input id="codeInput" class="code-input" placeholder="Ingresa el código" aria-label="Código secreto">
+      <button id="codeCheck" class="btn">Probar</button>
+      <p id="codeInfo" class="code-info"></p>
+    </div>
+  </div>
+
+  <!-- VISTA DÍA -->
+  <div id="dayView" class="day-view hidden" role="document">
+    <div class="day-card">
+      <div id="dayContent" class="day-content"></div>
+      <button id="backBtn" class="btn back">Volver al menú</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
